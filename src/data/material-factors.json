@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "title": "Illustrative material emission factors",
+  "description": "Placeholder embodied-carbon factors for demonstration only. No factor is sourced, geographically calibrated, or verified.",
+  "dataStatus": "illustrative",
+  "verificationStatus": "unverified",
+  "factors": [
+    {
+      "id": "concrete-placeholder",
+      "material": "Concrete",
+      "dataStatus": "illustrative",
+      "placeholder": true,
+      "emissionFactor": 320,
+      "unit": "kg CO2e/m3",
+      "source": "Illustrative placeholder; no external source used",
+      "geography": "Generic placeholder; not location-specific",
+      "lifecycleBoundary": "Cradle-to-gate placeholder (A1-A3); unverified",
+      "verificationStatus": "unverified"
+    },
+    {
+      "id": "steel-placeholder",
+      "material": "Steel",
+      "dataStatus": "illustrative",
+      "placeholder": true,
+      "emissionFactor": 1.9,
+      "unit": "kg CO2e/kg",
+      "source": "Illustrative placeholder; no external source used",
+      "geography": "Generic placeholder; not location-specific",
+      "lifecycleBoundary": "Cradle-to-gate placeholder (A1-A3); unverified",
+      "verificationStatus": "unverified"
+    }
+  ]
+}
