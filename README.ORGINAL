@@ -1,0 +1,44 @@
+CoolBeam AI 🌱
+
+AI-Powered Urban Climate Decision Support Platform
+
+1. Project Description
+
+CoolBeam AI is an AI-powered climate decision-support prototype designed to help urban planners, architects, civil engineers and development teams explore the climate impacts of urban development decisions.
+
+The platform brings two important urban climate challenges together:
+
+Urban Heat Exposure: Evaluates relative neighbourhood heat exposure using factors such as built-up density, impervious surface coverage, tree canopy and cool-roof coverage.
+
+Construction-Related Carbon Emissions: Estimates embodied carbon from construction materials such as concrete and steel, allowing users to compare baseline and proposed material scenarios.
+
+An integrated AI Climate Copilot interprets calculated results and provides practical recommendations to support more informed planning decisions.
+
+By combining interactive environmental analysis, material comparisons and AI-assisted recommendations, CoolBeam AI aims to make climate-conscious urban planning easier to explore and understand.
+
+Target Users: Municipal planners, architects, civil engineers and urban development teams.
+
+2. Features Developed Across Six Sprints
+
+Sprint 1 — Foundation and Project Setup
+
+Established the core structure and interface of CoolBeam AI.
+
+Key Features:
+
+Developed the main application structure and dashboard.
+Created four primary sections:
+
+Overview
+
+Heat Intelligence
+
+Carbon Optimizer
+
+AI Climate Copilot
+
+Established a sample neighbourhood dataset.
+
+Introduced a 3×3 neighbourhood grid for exploring urban conditions.
+
+Created the foundational interface for navigating between the platform's modules.
